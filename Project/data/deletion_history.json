@@ -1,0 +1,11 @@
+[
+    {
+        "account_number": "000000001",
+        "customer_id": "CUS000000001",
+        "customer_name": "Lyching",
+        "account_type": "Savings",
+        "final_balance": "0",
+        "closed_at": "2026-12-22T03:11:09.156214+00:00",
+        "status": "closed"
+    }
+]

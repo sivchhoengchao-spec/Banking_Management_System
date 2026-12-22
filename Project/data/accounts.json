@@ -1,0 +1,78 @@
+[
+    {
+        "account_number": "000000001",
+        "balance": "0",
+        "account_type": "Savings",
+        "is_closed": true,
+        "customer": {
+            "customer_id": "CUS000000001",
+            "name": "Lyching",
+            "phone": "012345678",
+            "address": "SteungTreang"
+        },
+        "interest_rate": "0.00"
+    },
+    {
+        "account_number": "000000002",
+        "balance": "11500",
+        "account_type": "Current",
+        "is_closed": false,
+        "customer": {
+            "customer_id": "CUS000000002",
+            "name": "Sivchhoeng",
+            "phone": "023456789",
+            "address": "BanteayMeanchey"
+        }
+    },
+    {
+        "account_number": "000000003",
+        "balance": "5200",
+        "account_type": "Savings",
+        "is_closed": false,
+        "customer": {
+            "customer_id": "CUS000000003",
+            "name": "Piheng",
+            "phone": "034567891",
+            "address": "KompongSpeu"
+        },
+        "interest_rate": "0.00"
+    },
+    {
+        "account_number": "000000004",
+        "balance": "4600",
+        "account_type": "Current",
+        "is_closed": false,
+        "customer": {
+            "customer_id": "CUS000000004",
+            "name": "Makara",
+            "phone": "078899404",
+            "address": "Phnom Penh"
+        }
+    },
+    {
+        "account_number": "000000005",
+        "balance": "800",
+        "account_type": "Savings",
+        "is_closed": false,
+        "customer": {
+            "customer_id": "CUS000000005",
+            "name": "Visal",
+            "phone": "035545452",
+            "address": "Battambong"
+        },
+        "interest_rate": "0.00"
+    },
+    {
+        "account_number": "000000006",
+        "balance": "0",
+        "account_type": "Savings",
+        "is_closed": false,
+        "customer": {
+            "customer_id": "CUS000000006",
+            "name": "Makara",
+            "phone": "078899404",
+            "address": "Phnom Penh"
+        },
+        "interest_rate": "0.00"
+    }
+]
